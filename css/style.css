@@ -657,6 +657,7 @@ body.tema-escuro .curso-badge {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 0.75rem;
   opacity: 0;
   transition: opacity var(--transicao);
 }
