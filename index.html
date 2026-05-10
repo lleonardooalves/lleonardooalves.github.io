@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo dos Santos Alves – Portfólio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="tema-claro">
+
+  <!-- ========================================================
+       NAVEGAÇÃO FIXA – visível em todas as seções da página
+       Utiliza âncoras para navegar sem recarregar a página
+  ======================================================== -->
+  <header id="cabecalho">
+    <nav class="nav-container">
+
+      <!-- Logo / nome clicável que volta ao topo -->
+      <a href="#hero" class="nav-logo">Leonardo Alves</a>
+
+      <!-- Botão hambúrguer para dispositivos móveis (controlado via JS) -->
+      <button class="hamburguer" id="btnMenu" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Links de navegação principais -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre"     class="nav-link">Sobre mim</a></li>
+        <li><a href="#formacao"  class="nav-link">Formação</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+        <li><a href="#contato"   class="nav-link">Contato</a></li>
+        <!-- Botão que alterna entre tema claro e escuro via JS -->
+        <li>
+          <button id="btnTema" class="btn-tema" aria-label="Alternar tema">
+            🌙 Tema Escuro
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========================================================
+         SEÇÃO HERO – apresentação inicial
+    ======================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-conteudo">
+        <p class="hero-saudacao">Olá, me chamo</p>
+        <h1 class="hero-nome">Leonardo dos Santos Alves</h1>
+        <h2 class="hero-cargo">Desenvolvedor Mobile · QA Engineer</h2>
+        <p class="hero-descricao">
+          React Native · TypeScript · QA Automation · AWS
+        </p>
+        <div class="hero-botoes">
+          <a href="#sobre"   class="btn-hero">Conheça meu trabalho</a>
+          <a href="#contato" class="btn-hero btn-hero-outline">Entre em contato</a>
+        </div>
+      </div>
+      <!-- Elemento decorativo de fundo -->
+      <div class="hero-circulo"></div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 1 – SOBRE MIM
+         Informações pessoais, apresentação e habilidades
+    ======================================================== -->
+    <section id="sobre" class="secao">
+      <div class="container">
+        <h2 class="secao-titulo">Sobre mim</h2>
+        <div class="sobre-grid">
+
+          <!-- Avatar com iniciais -->
+          <div class="sobre-foto">
+            <div class="avatar-placeholder">
+              <img src="assets/avatar.jpg" alt="Foto de Leonardo dos Santos Alves" class="avatar-imagem" />
+            </div>
+            <!-- Links de redes sociais abaixo do avatar -->
+            <div class="avatar-links">
+              <a href="https://www.linkedin.com/in/lleonardoalves/" target="_blank" rel="noopener" class="link-social" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/lleonardooalves" target="_blank" rel="noopener" class="link-social" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <!-- Texto de apresentação pessoal -->
+          <div class="sobre-texto">
+            <p>
+              Sou desenvolvedor com experiência prática no ecossistema mobile — especialmente
+              React Native e TypeScript. Comecei minha trajetória construindo aplicações
+              Android e iOS do zero e, ao longo do caminho, fui mergulhando em QA Automation,
+              o que me deu uma visão bem ampla do ciclo completo do software: do primeiro commit
+              ao deploy em produção com qualidade garantida.
+            </p>
+            <p>
+              Atualmente trabalho como Quality Engineer na Spread Tecnologia, onde lidero
+              iniciativas de automação de testes e integração contínua. Quando não estou
+              no terminal, gosto de acompanhar novidades do mundo mobile, explorar ferramentas
+              novas. Acredito que bons produtos nascem da combinação entre código sólido 
+              e atenção genuína à experiência do usuário.
+            </p>
+
+            <!-- Dados de contato rápido -->
+            <ul class="sobre-info">
+              <li><strong>Nome:</strong> Leonardo dos Santos Alves</li>
+              <li><strong>Localização:</strong> Rio Grande do Sul – Brasil</li>
+              <li><strong>E-mail:</strong> leonardo1029leonardo1029@gmail.com</li>
+              <li><strong>Telefone:</strong> +55 (54) 99994-6362</li>
+              <li><strong>Disponibilidade:</strong> Aberto a oportunidades</li>
+            </ul>
+
+            <!-- Habilidades técnicas com barras de progresso animadas via JS -->
+            <div class="habilidades">
+              <h3>Habilidades Técnicas</h3>
+
+              <div class="habilidade-item">
+                <span>React Native / TypeScript</span>
+                <div class="barra-fundo">
+                  <div class="barra-progresso" data-largura="90"></div>
+                </div>
+              </div>
+
+              <div class="habilidade-item">
+                <span>QA Automation · Java · Selenium · Appium</span>
+                <div class="barra-fundo">
+                  <div class="barra-progresso" data-largura="85"></div>
+                </div>
+              </div>
+
+              <div class="habilidade-item">
+                <span>APIs REST · Postman · Axios</span>
+                <div class="barra-fundo">
+                  <div class="barra-progresso" data-largura="82"></div>
+                </div>
+              </div>
+
+              <div class="habilidade-item">
+                <span>Redux · Zustand · Context API</span>
+                <div class="barra-fundo">
+                  <div class="barra-progresso" data-largura="78"></div>
+                </div>
+              </div>
+
+              <div class="habilidade-item">
+                <span>Git · GitHub · Azure DevOps CI/CD</span>
+                <div class="barra-fundo">
+                  <div class="barra-progresso" data-largura="80"></div>
+                </div>
+              </div>
+
+              <div class="habilidade-item">
+                <span>AWS Cloud</span>
+                <div class="barra-fundo">
+                  <div class="barra-progresso" data-largura="65"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Experiência profissional resumida dentro da seção Sobre mim -->
+            <div class="experiencia">
+              <h3>Experiência Profissional</h3>
+
+              <div class="exp-item">
+                <div class="exp-cabecalho">
+                  <div>
+                    <h4>Quality Engineer – QA Automation</h4>
+                    <span class="exp-empresa">Spread Tecnologia · São Paulo, Brasil · Remoto</span>
+                  </div>
+                  <span class="exp-periodo">Set/2024 – Atual</span>
+                </div>
+                <p>
+                  Liderança de iniciativas de automação que reduziram regressões em 20% e bugs
+                  em produção em 20%. Desenvolvimento de suítes com Java, Selenium WebDriver e
+                  Appium. Integração de testes em Azure DevOps Pipelines e cobertura
+                  automatizada atingindo 50%.
+                </p>
+              </div>
+
+              <div class="exp-item">
+                <div class="exp-cabecalho">
+                  <div>
+                    <h4>Desenvolvedor Mobile React Native</h4>
+                    <span class="exp-empresa">Compass UOL · São Paulo, Brasil · Remoto</span>
+                  </div>
+                  <span class="exp-periodo">Jun/2023 – Dez/2023</span>
+                </div>
+                <p>
+                  Entrega de 2 aplicações mobile (Android e iOS) em 7 meses, atingindo 100%
+                  das metas do programa. Uso de React Native, TypeScript, Redux, Zustand e
+                  integração com APIs REST via Axios. Ambiente ágil com Scrum e Kanban.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 2 – FORMAÇÃO
+         Educação, certificações e idiomas
+    ======================================================== -->
+    <section id="formacao" class="secao secao-alternada">
+      <div class="container">
+        <h2 class="secao-titulo">Formação</h2>
+
+        <!-- Linha do tempo de formação acadêmica -->
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-ponto"></div>
+            <div class="timeline-conteudo">
+              <span class="timeline-ano">2024 – Cursando</span>
+              <h3>Bacharelado em Ciência da Computação</h3>
+              <p class="timeline-instituicao">Centro Universitário Uninter</p>
+              <p>
+                Graduação em andamento com foco em desenvolvimento de software, estruturas de
+                dados, redes de computadores e fundamentos da engenharia de sistemas.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-ponto"></div>
+            <div class="timeline-conteudo">
+              <span class="timeline-ano">Jun – Dez 2023</span>
+              <h3>Programa de Bolsas – Desenvolvimento Mobile React Native</h3>
+              <p class="timeline-instituicao">Compass UOL</p>
+              <p>
+                Imersão intensiva em React Native, TypeScript, gerenciamento de estado,
+                testes, arquitetura mobile e práticas de desenvolvimento ágil. Concluí 100%
+                das metas dentro do prazo estipulado.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Certificações -->
+        <h3 class="subtitulo">Certificações</h3>
+        <div class="cursos-grid">
+
+          <div class="curso-card">
+            <div class="curso-icone">☁️</div>
+            <h4>AWS Certified Cloud Practitioner</h4>
+            <p>Amazon Web Services</p>
+            <span class="curso-badge">Certificado</span>
+          </div>
+
+          <div class="curso-card">
+            <div class="curso-icone">🤝</div>
+            <h4>AWS Partner: Accreditation</h4>
+            <p>Technical – Amazon Web Services</p>
+            <span class="curso-badge">Certificado</span>
+          </div>
+
+          <div class="curso-card">
+            <div class="curso-icone">📱</div>
+            <h4>React Native &amp; TypeScript</h4>
+            <p>Compass UOL / Programa de Bolsas</p>
+            <span class="curso-badge">Concluído</span>
+          </div>
+
+          <div class="curso-card">
+            <div class="curso-icone">🧪</div>
+            <h4>QA Automation · Selenium · Appium</h4>
+            <p>Experiência aplicada na Spread Tecnologia</p>
+            <span class="curso-badge">Em prática</span>
+          </div>
+
+        </div>
+
+        <!-- Idiomas -->
+        <h3 class="subtitulo">Idiomas</h3>
+        <div class="idiomas-grid">
+          <div class="idioma-item">
+            <span class="idioma-bandeira">🇧🇷</span>
+            <div>
+              <span class="idioma-nome">Português</span>
+              <span class="idioma-nivel">Nativo</span>
+            </div>
+          </div>
+          <div class="idioma-item">
+            <span class="idioma-bandeira">🇺🇸</span>
+            <div>
+              <span class="idioma-nome">Inglês</span>
+              <span class="idioma-nivel">Intermediário</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 3 – PORTFÓLIO
+         Projetos realizados com links
+    ======================================================== -->
+    <section id="portfolio" class="secao">
+      <div class="container">
+        <h2 class="secao-titulo">Portfólio</h2>
+        <p class="secao-descricao">Projetos profissionais e pessoais que fazem parte da minha trajetória.</p>
+
+        <div class="projetos-grid">
+
+          <!-- Projeto 1 – App E-commerce Mobile -->
+          <article class="projeto-card">
+            <div class="projeto-imagem projeto-img-1">
+              <div class="projeto-overlay">
+                <a href="https://github.com/lleonardooalves/ecommerce-mobile-app" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
+              </div>
+            </div>
+            <div class="projeto-info">
+              <h3>App E-commerce Mobile</h3>
+              <p>
+                Aplicação mobile completa (Android e iOS) com autenticação Firebase,
+                carrinho de compras em Redux, listagem de produtos e fluxo de checkout.
+                MVP entregue em 7 meses com redução de 22% no abandono do checkout.
+              </p>
+              <div class="projeto-tags">
+                <span class="tag">React Native</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Redux</span>
+                <span class="tag">Firebase</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 2 – Squad Builder mobile -->
+          <article class="projeto-card">
+            <div class="projeto-imagem projeto-img-2">
+              <div class="projeto-overlay">
+                <a href="https://github.com/lleonardooalves/squad-builder" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
+              </div>
+            </div>
+            <div class="projeto-info">
+              <h3>Squad Builder mobile</h3>
+              <p>
+                Aplicação mobile para criação e gerenciamento de squads em ambientes corporativos.
+                Desenvolvida com React Native e TypeScript, com favoritos, squad, atributos e cards de players.
+              </p>
+              <div class="projeto-tags">
+                <span class="tag">React Native</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Zustand</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3 – App de Delivery de Comida -->
+          <article class="projeto-card">
+            <div class="projeto-imagem projeto-img-3">
+              <div class="projeto-overlay">
+                <a href="https://github.com/lleonardooalves/food-delivery-app" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
+              </div>
+            </div>
+            <div class="projeto-info">
+              <h3>App de Delivery de Comida</h3>
+              <p>
+                Aplicação mobile para pedido e entrega de refeições. Desenvolvida com React Native e JavaScript,
+                com integração ao Firebase para autenticação e gerenciamento de pedidos.
+              </p>
+              <div class="projeto-tags">
+                <span class="tag">React Native</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Team</span>
+              </div>
+            </div>
+              
+
+          </article>
+
+          <!-- Projeto 4 – Portfólio Web -->
+          <article class="projeto-card">
+            <div class="projeto-imagem projeto-img-4">
+              <div class="projeto-overlay">
+                <a href="https://github.com/leonardo1029" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
+              </div>
+            </div>
+            <div class="projeto-info">
+              <h3>Portfólio Pessoal Web</h3>
+              <p>
+                Este portfólio! Desenvolvido com HTML5, CSS3 puro e JavaScript vanilla,
+                sem nenhum framework. Single page com tema claro/escuro, formulário
+                validado e menu responsivo.
+              </p>
+              <div class="projeto-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 4 – CONTATO
+         Formulário com validação obrigatória em JavaScript
+    ======================================================== -->
+    <section id="contato" class="secao secao-alternada">
+      <div class="container">
+        <h2 class="secao-titulo">Contato</h2>
+        <p class="secao-descricao">
+          Tem uma oportunidade, projeto ou só quer trocar uma ideia? Me manda uma mensagem!
+        </p>
+
+        <div class="contato-grid">
+
+          <!-- Informações de contato -->
+          <div class="contato-info">
+            <div class="contato-item">
+              <span class="contato-icone">📧</span>
+              <div>
+                <strong>E-mail</strong>
+                <p>leonardo1029leonardo1029@gmail.com</p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icone">📱</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <p>+55 (54) 99994-6362</p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icone">📍</span>
+              <div>
+                <strong>Localização</strong>
+                <p>Rio Grande do Sul – Brasil</p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icone">💼</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <p><a href="https://www.linkedin.com/in/lleonardoalves/" target="_blank" rel="noopener">linkedin.com/in/lleonardoalves</a></p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icone">🐙</span>
+              <div>
+                <strong>GitHub</strong>
+                <p><a href="https://github.com/lleonardooalves" target="_blank" rel="noopener">github.com/lleonardooalves</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulário de contato validado via JavaScript -->
+          <form id="formContato" class="formulario" novalidate>
+
+            <!-- Campo Nome -->
+            <div class="campo-grupo">
+              <label for="nome">Nome *</label>
+              <input
+                type="text"
+                id="nome"
+                name="nome"
+                placeholder="Seu nome completo"
+                autocomplete="name"
+              />
+              <!-- Mensagem de erro exibida via JS quando campo for inválido -->
+              <span class="erro" id="erroNome"></span>
+            </div>
+
+            <!-- Campo E-mail -->
+            <div class="campo-grupo">
+              <label for="email">E-mail *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="seu@email.com"
+                autocomplete="email"
+              />
+              <span class="erro" id="erroEmail"></span>
+            </div>
+
+            <!-- Campo Mensagem -->
+            <div class="campo-grupo">
+              <label for="mensagem">Mensagem *</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="5"
+                placeholder="Escreva sua mensagem aqui..."
+              ></textarea>
+              <span class="erro" id="erroMensagem"></span>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar mensagem</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+    <div class="modal-caixa">
+      <div class="modal-icone">✅</div>
+      <h3 id="modalTitulo">Mensagem enviada!</h3>
+      <!-- O texto abaixo é atualizado dinamicamente pelo JS com o nome do visitante -->
+      <p id="modalTexto">Obrigado pelo contato! Responderei em breve.</p>
+      <button id="btnFecharModal" class="btn-enviar">Fechar</button>
+    </div>
+  </div>
+  <div id="modalFundo" class="modal-fundo"></div>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>&copy; 2026 Leonardo dos Santos Alves · Desenvolvido com HTML5, CSS3 e JavaScript</p>
+  </footer>
+
+  <!-- JS carregado ao final para não bloquear o renderizador -->
+  <script src="js/main.js"></script>
+</body>
+</html>
