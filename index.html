@@ -3,35 +3,46 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Leonardo dos Santos Alves – Portfólio</title>
+
+  <title>Leonardo dos Santos Alves – Desenvolvedor Full Stack</title>
+
+  <meta name="description" content="Portfólio de Leonardo dos Santos Alves – desenvolvedor full stack com foco em React Native, TypeScript, NestJS, Prisma e PostgreSQL, com background em QA Automation." />
+  <meta name="author" content="Leonardo dos Santos Alves" />
+  <link rel="canonical" href="https://lleonardooalves.github.io/" />
+  <meta name="theme-color" content="#2563eb" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://lleonardooalves.github.io/" />
+  <meta property="og:title" content="Leonardo dos Santos Alves – Desenvolvedor Full Stack" />
+  <meta property="og:description" content="Mobile em React Native, APIs em NestJS + Prisma + PostgreSQL e qualidade automatizada. Veja os projetos." />
+  <meta property="og:image" content="https://lleonardooalves.github.io/assets/avatar.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Favicon em SVG inline: dispensa arquivo externo e uma requisição -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232563eb'/><text x='50' y='69' font-size='50' font-family='Segoe UI, sans-serif' font-weight='700' fill='white' text-anchor='middle'>LA</text></svg>" />
+
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body class="tema-claro">
 
-  <!-- ========================================================
-       NAVEGAÇÃO FIXA – visível em todas as seções da página
-       Utiliza âncoras para navegar sem recarregar a página
-  ======================================================== -->
   <header id="cabecalho">
     <nav class="nav-container">
 
-      <!-- Logo / nome clicável que volta ao topo -->
       <a href="#hero" class="nav-logo">Leonardo Alves</a>
 
-      <!-- Botão hambúrguer para dispositivos móveis (controlado via JS) -->
       <button class="hamburguer" id="btnMenu" aria-label="Abrir menu" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      <!-- Links de navegação principais -->
       <ul class="nav-links" id="navLinks">
         <li><a href="#sobre"     class="nav-link">Sobre mim</a></li>
+        <li><a href="#stack"     class="nav-link">Stack</a></li>
         <li><a href="#formacao"  class="nav-link">Formação</a></li>
         <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
         <li><a href="#contato"   class="nav-link">Contato</a></li>
-        <!-- Botão que alterna entre tema claro e escuro via JS -->
         <li>
           <button id="btnTema" class="btn-tema" aria-label="Alternar tema">
             🌙 Tema Escuro
@@ -43,41 +54,42 @@
 
   <main>
 
-    <!-- ========================================================
-         SEÇÃO HERO – apresentação inicial
-    ======================================================== -->
     <section class="hero" id="hero">
       <div class="hero-conteudo">
         <p class="hero-saudacao">Olá, me chamo</p>
         <h1 class="hero-nome">Leonardo dos Santos Alves</h1>
-        <h2 class="hero-cargo">Desenvolvedor Mobile · QA Engineer</h2>
+        <h2 class="hero-cargo">Desenvolvedor Full Stack · Mobile &amp; Back-end</h2>
         <p class="hero-descricao">
-          React Native · TypeScript · QA Automation · AWS
+          Do app na mão do usuário até a API e o banco em produção.
         </p>
+
+        <ul class="hero-badges">
+          <li>React Native</li>
+          <li>TypeScript</li>
+          <li>NestJS</li>
+          <li>Prisma</li>
+          <li>PostgreSQL</li>
+          <li>Docker</li>
+        </ul>
+
         <div class="hero-botoes">
-          <a href="#sobre"   class="btn-hero">Conheça meu trabalho</a>
-          <a href="#contato" class="btn-hero btn-hero-outline">Entre em contato</a>
+          <a href="#portfolio" class="btn-hero">Ver projetos</a>
+          <a href="#contato"   class="btn-hero btn-hero-outline">Entre em contato</a>
         </div>
       </div>
-      <!-- Elemento decorativo de fundo -->
+      <!-- Div vazia de propósito: só decoração, sem conteúdo semântico -->
       <div class="hero-circulo"></div>
     </section>
 
-    <!-- ========================================================
-         SEÇÃO 1 – SOBRE MIM
-         Informações pessoais, apresentação e habilidades
-    ======================================================== -->
     <section id="sobre" class="secao">
       <div class="container">
         <h2 class="secao-titulo">Sobre mim</h2>
         <div class="sobre-grid">
 
-          <!-- Avatar com iniciais -->
           <div class="sobre-foto">
             <div class="avatar-placeholder">
               <img src="assets/avatar.jpg" alt="Foto de Leonardo dos Santos Alves" class="avatar-imagem" />
             </div>
-            <!-- Links de redes sociais abaixo do avatar -->
             <div class="avatar-links">
               <a href="https://www.linkedin.com/in/lleonardoalves/" target="_blank" rel="noopener" class="link-social" aria-label="LinkedIn">
                 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
@@ -90,80 +102,38 @@
             </div>
           </div>
 
-          <!-- Texto de apresentação pessoal -->
           <div class="sobre-texto">
             <p>
-              Sou desenvolvedor com experiência prática no ecossistema mobile — especialmente
-              React Native e TypeScript. Comecei minha trajetória construindo aplicações
-              Android e iOS do zero e, ao longo do caminho, fui mergulhando em QA Automation,
-              o que me deu uma visão bem ampla do ciclo completo do software: do primeiro commit
-              ao deploy em produção com qualidade garantida.
+              Comecei no mobile, construindo aplicações Android e iOS do zero com React Native e
+              TypeScript. Depois entrei em QA Automation, o que me deu uma visão bem clara de como
+              o software quebra na prática. Nos últimos meses fechei o ciclo indo para o back-end:
+              hoje construo APIs REST com <strong>NestJS</strong>, <strong>Prisma</strong> e
+              <strong>PostgreSQL</strong>, com autenticação JWT, containers Docker e deploy em
+              produção.
+            </p>
+            <p>
+              Meu projeto mais recente resume bem isso: o <strong>Squad Builder</strong> nasceu
+              como um app com dados mockados e virou um produto full stack de verdade — app em
+              React Native consumindo uma API própria, com banco relacional, migrations,
+              regras de negócio validadas no servidor, controle de acesso por papel e
+              documentação Swagger publicada.
             </p>
             <p>
               Atualmente trabalho como Quality Engineer na Spread Tecnologia, onde lidero
-              iniciativas de automação de testes e integração contínua. Quando não estou
-              no terminal, gosto de acompanhar novidades do mundo mobile, explorar ferramentas
-              novas. Acredito que bons produtos nascem da combinação entre código sólido 
-              e atenção genuína à experiência do usuário.
+              iniciativas de automação de testes e integração contínua. Acredito que bons
+              produtos nascem da combinação entre código sólido, arquitetura pensada e
+              atenção genuína à experiência de quem usa.
             </p>
 
-            <!-- Dados de contato rápido -->
             <ul class="sobre-info">
               <li><strong>Nome:</strong> Leonardo dos Santos Alves</li>
               <li><strong>Localização:</strong> Rio Grande do Sul – Brasil</li>
               <li><strong>E-mail:</strong> leonardo1029leonardo1029@gmail.com</li>
               <li><strong>Telefone:</strong> +55 (54) 99994-6362</li>
+              <li><strong>Foco atual:</strong> Full Stack (React Native + NestJS)</li>
               <li><strong>Disponibilidade:</strong> Aberto a oportunidades</li>
             </ul>
 
-            <!-- Habilidades técnicas com barras de progresso animadas via JS -->
-            <div class="habilidades">
-              <h3>Habilidades Técnicas</h3>
-
-              <div class="habilidade-item">
-                <span>React Native / TypeScript</span>
-                <div class="barra-fundo">
-                  <div class="barra-progresso" data-largura="90"></div>
-                </div>
-              </div>
-
-              <div class="habilidade-item">
-                <span>QA Automation · Java · Selenium · Appium</span>
-                <div class="barra-fundo">
-                  <div class="barra-progresso" data-largura="85"></div>
-                </div>
-              </div>
-
-              <div class="habilidade-item">
-                <span>APIs REST · Postman · Axios</span>
-                <div class="barra-fundo">
-                  <div class="barra-progresso" data-largura="82"></div>
-                </div>
-              </div>
-
-              <div class="habilidade-item">
-                <span>Redux · Zustand · Context API</span>
-                <div class="barra-fundo">
-                  <div class="barra-progresso" data-largura="78"></div>
-                </div>
-              </div>
-
-              <div class="habilidade-item">
-                <span>Git · GitHub · Azure DevOps CI/CD</span>
-                <div class="barra-fundo">
-                  <div class="barra-progresso" data-largura="80"></div>
-                </div>
-              </div>
-
-              <div class="habilidade-item">
-                <span>AWS Cloud</span>
-                <div class="barra-fundo">
-                  <div class="barra-progresso" data-largura="65"></div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Experiência profissional resumida dentro da seção Sobre mim -->
             <div class="experiencia">
               <h3>Experiência Profissional</h3>
 
@@ -178,8 +148,8 @@
                 <p>
                   Liderança de iniciativas de automação que reduziram regressões em 20% e bugs
                   em produção em 20%. Desenvolvimento de suítes com Java, Selenium WebDriver e
-                  Appium. Integração de testes em Azure DevOps Pipelines e cobertura
-                  automatizada atingindo 50%.
+                  Appium, além de testes de API. Integração dos testes em Azure DevOps Pipelines,
+                  com cobertura automatizada atingindo 50%.
                 </p>
               </div>
 
@@ -204,18 +174,131 @@
       </div>
     </section>
 
-    <!-- ========================================================
-         SEÇÃO 2 – FORMAÇÃO
-         Educação, certificações e idiomas
-    ======================================================== -->
-    <section id="formacao" class="secao secao-alternada">
+    <section id="stack" class="secao secao-alternada">
+      <div class="container">
+        <h2 class="secao-titulo">Stack &amp; Ferramentas</h2>
+        <p class="secao-descricao">
+          O que eu uso no dia a dia, do app à infraestrutura. Tudo aqui aparece em algum
+          projeto ou experiência real.
+        </p>
+
+        <div class="stack-grid">
+
+          <article class="stack-card revelar">
+            <div class="stack-cabecalho">
+              <span class="stack-icone" aria-hidden="true">📱</span>
+              <h3>Front-end &amp; Mobile</h3>
+            </div>
+            <p class="stack-descricao">
+              Apps Android e iOS com arquitetura em camadas (view + hooks + estado global)
+              e componentes reutilizáveis.
+            </p>
+            <ul class="stack-lista">
+              <li class="chip">React Native</li>
+              <li class="chip">Expo</li>
+              <li class="chip">Expo Router</li>
+              <li class="chip">TypeScript</li>
+              <li class="chip">React</li>
+              <li class="chip">Zustand</li>
+              <li class="chip">Redux</li>
+              <li class="chip">React Navigation</li>
+              <li class="chip">Reanimated</li>
+              <li class="chip">HTML5 · CSS3</li>
+            </ul>
+          </article>
+
+          <article class="stack-card revelar">
+            <div class="stack-cabecalho">
+              <span class="stack-icone" aria-hidden="true">🧩</span>
+              <h3>Back-end</h3>
+            </div>
+            <p class="stack-descricao">
+              APIs REST em Node.js com módulos, injeção de dependência, DTOs validados e
+              documentação gerada a partir do próprio código.
+            </p>
+            <ul class="stack-lista">
+              <li class="chip">Node.js</li>
+              <li class="chip">NestJS</li>
+              <li class="chip">TypeScript</li>
+              <li class="chip">API REST</li>
+              <li class="chip">Prisma ORM</li>
+              <li class="chip">JWT · Passport</li>
+              <li class="chip">bcrypt</li>
+              <li class="chip">class-validator</li>
+              <li class="chip">Swagger / OpenAPI</li>
+            </ul>
+          </article>
+
+          <article class="stack-card revelar">
+            <div class="stack-cabecalho">
+              <span class="stack-icone" aria-hidden="true">🗄️</span>
+              <h3>Banco de dados &amp; Infra</h3>
+            </div>
+            <p class="stack-descricao">
+              Modelagem relacional com migrations versionadas, banco em container no
+              desenvolvimento e gerenciado em produção.
+            </p>
+            <ul class="stack-lista">
+              <li class="chip">PostgreSQL</li>
+              <li class="chip">Prisma Migrate</li>
+              <li class="chip">Docker · Compose</li>
+              <li class="chip">Neon</li>
+              <li class="chip">Render</li>
+              <li class="chip">AWS Cloud</li>
+              <li class="chip">Variáveis de ambiente</li>
+            </ul>
+          </article>
+
+          <article class="stack-card revelar">
+            <div class="stack-cabecalho">
+              <span class="stack-icone" aria-hidden="true">🧪</span>
+              <h3>QA &amp; Testes</h3>
+            </div>
+            <p class="stack-descricao">
+              Automação web e mobile, testes de API e testes unitários das regras de negócio
+              rodando junto do pipeline.
+            </p>
+            <ul class="stack-lista">
+              <li class="chip">Java</li>
+              <li class="chip">Selenium WebDriver</li>
+              <li class="chip">Appium</li>
+              <li class="chip">Jest</li>
+              <li class="chip">Testes unitários</li>
+              <li class="chip">Testes de API</li>
+              <li class="chip">Postman</li>
+            </ul>
+          </article>
+
+          <article class="stack-card revelar">
+            <div class="stack-cabecalho">
+              <span class="stack-icone" aria-hidden="true">⚙️</span>
+              <h3>Processo &amp; Ferramentas</h3>
+            </div>
+            <p class="stack-descricao">
+              Fluxo de trabalho com branches, pull requests e integração contínua, do commit
+              ao deploy.
+            </p>
+            <ul class="stack-lista">
+              <li class="chip">Git · GitHub</li>
+              <li class="chip">Pull Requests</li>
+              <li class="chip">Azure DevOps</li>
+              <li class="chip">CI/CD</li>
+              <li class="chip">ESLint · Prettier</li>
+              <li class="chip">Scrum · Kanban</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="formacao" class="secao">
       <div class="container">
         <h2 class="secao-titulo">Formação</h2>
 
-        <!-- Linha do tempo de formação acadêmica -->
         <div class="timeline">
 
-          <div class="timeline-item">
+          <div class="timeline-item revelar">
             <div class="timeline-ponto"></div>
             <div class="timeline-conteudo">
               <span class="timeline-ano">2024 – Cursando</span>
@@ -223,12 +306,13 @@
               <p class="timeline-instituicao">Centro Universitário Uninter</p>
               <p>
                 Graduação em andamento com foco em desenvolvimento de software, estruturas de
-                dados, redes de computadores e fundamentos da engenharia de sistemas.
+                dados, banco de dados, redes de computadores e fundamentos da engenharia de
+                sistemas.
               </p>
             </div>
           </div>
 
-          <div class="timeline-item">
+          <div class="timeline-item revelar">
             <div class="timeline-ponto"></div>
             <div class="timeline-conteudo">
               <span class="timeline-ano">Jun – Dez 2023</span>
@@ -244,41 +328,53 @@
 
         </div>
 
-        <!-- Certificações -->
-        <h3 class="subtitulo">Certificações</h3>
+        <h3 class="subtitulo">Certificações &amp; estudos aplicados</h3>
         <div class="cursos-grid">
 
-          <div class="curso-card">
+          <div class="curso-card revelar">
             <div class="curso-icone">☁️</div>
             <h4>AWS Certified Cloud Practitioner</h4>
             <p>Amazon Web Services</p>
             <span class="curso-badge">Certificado</span>
           </div>
 
-          <div class="curso-card">
+          <div class="curso-card revelar">
             <div class="curso-icone">🤝</div>
             <h4>AWS Partner: Accreditation</h4>
             <p>Technical – Amazon Web Services</p>
             <span class="curso-badge">Certificado</span>
           </div>
 
-          <div class="curso-card">
+          <div class="curso-card revelar">
             <div class="curso-icone">📱</div>
             <h4>React Native &amp; TypeScript</h4>
             <p>Compass UOL / Programa de Bolsas</p>
             <span class="curso-badge">Concluído</span>
           </div>
 
-          <div class="curso-card">
+          <div class="curso-card revelar">
+            <div class="curso-icone">🧩</div>
+            <h4>Back-end Node.js · NestJS + Prisma</h4>
+            <p>Estudo aplicado na API do Squad Builder</p>
+            <span class="curso-badge badge-pratica">Em prática</span>
+          </div>
+
+          <div class="curso-card revelar">
             <div class="curso-icone">🧪</div>
             <h4>QA Automation · Selenium · Appium</h4>
             <p>Experiência aplicada na Spread Tecnologia</p>
-            <span class="curso-badge">Em prática</span>
+            <span class="curso-badge badge-pratica">Em prática</span>
+          </div>
+
+          <div class="curso-card revelar">
+            <div class="curso-icone">🐘</div>
+            <h4>PostgreSQL &amp; Docker</h4>
+            <p>Modelagem, migrations e containers em projetos próprios</p>
+            <span class="curso-badge badge-pratica">Em prática</span>
           </div>
 
         </div>
 
-        <!-- Idiomas -->
         <h3 class="subtitulo">Idiomas</h3>
         <div class="idiomas-grid">
           <div class="idioma-item">
@@ -300,20 +396,125 @@
       </div>
     </section>
 
-    <!-- ========================================================
-         SEÇÃO 3 – PORTFÓLIO
-         Projetos realizados com links
-    ======================================================== -->
-    <section id="portfolio" class="secao">
+    <section id="portfolio" class="secao secao-alternada">
       <div class="container">
         <h2 class="secao-titulo">Portfólio</h2>
         <p class="secao-descricao">Projetos profissionais e pessoais que fazem parte da minha trajetória.</p>
 
+        <article class="projeto-destaque revelar">
+          <span class="destaque-selo">Projeto full stack</span>
+
+          <div class="destaque-conteudo">
+            <div class="destaque-texto">
+              <h3>Squad Builder — App + API</h3>
+              <p>
+                App de montar times de futebol que começou com dados mockados no dispositivo e
+                virou um produto full stack completo: o app em React Native consome uma API
+                própria em NestJS, com banco PostgreSQL, autenticação JWT e dados isolados por
+                usuário.
+              </p>
+              <p>
+                As regras de formação (máximo de 11 jogadores e limite por posição) são
+                validadas <strong>no servidor</strong> — o app também valida, mas por
+                experiência; o back-end valida para garantir a regra. Favoritos e times são
+                relações N:N com chave composta, o que impede duplicatas no próprio banco, e as
+                rotas de escrita do catálogo são restritas a administradores, com o papel lido
+                do banco a cada requisição.
+              </p>
+
+              <ul class="destaque-features">
+                <li>Autenticação com JWT, bcrypt e rotas protegidas por guard</li>
+                <li>CRUD de jogadores com DTOs validados e atributos flexíveis por posição</li>
+                <li>Migrations versionadas com Prisma e seed do catálogo</li>
+                <li>Documentação Swagger gerada automaticamente a partir do código</li>
+                <li>Postgres em Docker no dev, Neon + Render em produção</li>
+              </ul>
+
+              <div class="projeto-tags">
+                <span class="tag">React Native</span>
+                <span class="tag">Expo Router</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Zustand</span>
+                <span class="tag">NestJS</span>
+                <span class="tag">Prisma</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">JWT</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Swagger</span>
+              </div>
+
+              <div class="destaque-links">
+                <a href="https://squad-builder-api-ri3o.onrender.com/docs" target="_blank" rel="noopener" class="btn-link btn-link-primario">
+                  API ao vivo (Swagger)
+                </a>
+                <a href="https://github.com/lleonardooalves/squad-builder" target="_blank" rel="noopener" class="btn-link">
+                  Código do app
+                </a>
+                <a href="https://github.com/lleonardooalves/squad-builder-backend" target="_blank" rel="noopener" class="btn-link">
+                  Código da API
+                </a>
+              </div>
+
+              <p class="nota-api">
+                ⏱️ A API roda no plano gratuito do Render, que hiberna após 15 minutos de
+                inatividade — a primeira requisição pode levar cerca de um minuto.
+              </p>
+            </div>
+
+            <aside class="destaque-arquitetura" aria-label="Arquitetura do projeto">
+              <h4>Arquitetura</h4>
+              <ol class="arquitetura-fluxo">
+                <li>
+                  <span class="arq-camada">App mobile</span>
+                  <span class="arq-detalhe">React Native · Expo Router · Zustand</span>
+                </li>
+                <li>
+                  <span class="arq-camada">API REST</span>
+                  <span class="arq-detalhe">NestJS · JWT · class-validator · Swagger</span>
+                </li>
+                <li>
+                  <span class="arq-camada">Banco de dados</span>
+                  <span class="arq-detalhe">PostgreSQL · Prisma · migrations</span>
+                </li>
+                <li>
+                  <span class="arq-camada">Produção</span>
+                  <span class="arq-detalhe">Render (API) · Neon (banco)</span>
+                </li>
+              </ol>
+            </aside>
+          </div>
+        </article>
+
+        <h3 class="subtitulo">Outros projetos</h3>
+
         <div class="projetos-grid">
 
-          <!-- Projeto 1 – App E-commerce Mobile -->
-          <article class="projeto-card">
+          <article class="projeto-card revelar">
             <div class="projeto-imagem projeto-img-1">
+              <div class="projeto-overlay">
+                <a href="https://github.com/lleonardooalves/spacex" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
+              </div>
+            </div>
+            <div class="projeto-info">
+              <h3>SpaceX Missions</h3>
+              <p>
+                App mobile desenvolvido para um teste técnico, consumindo a API pública de
+                missões da SpaceX. Listagem, detalhes das missões, tratamento de estados de
+                carregamento e erro.
+              </p>
+              <div class="projeto-tags">
+                <span class="tag">React Native</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">API REST</span>
+              </div>
+              <div class="projeto-acoes">
+                <a href="https://github.com/lleonardooalves/spacex" target="_blank" rel="noopener">Ver no GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto-card revelar">
+            <div class="projeto-imagem projeto-img-2">
               <div class="projeto-overlay">
                 <a href="https://github.com/lleonardooalves/ecommerce-mobile-app" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
               </div>
@@ -331,32 +532,13 @@
                 <span class="tag">Redux</span>
                 <span class="tag">Firebase</span>
               </div>
-            </div>
-          </article>
-
-          <!-- Projeto 2 – Squad Builder mobile -->
-          <article class="projeto-card">
-            <div class="projeto-imagem projeto-img-2">
-              <div class="projeto-overlay">
-                <a href="https://github.com/lleonardooalves/squad-builder" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
-              </div>
-            </div>
-            <div class="projeto-info">
-              <h3>Squad Builder mobile</h3>
-              <p>
-                Aplicação mobile para criação e gerenciamento de squads em ambientes corporativos.
-                Desenvolvida com React Native e TypeScript, com favoritos, squad, atributos e cards de players.
-              </p>
-              <div class="projeto-tags">
-                <span class="tag">React Native</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Zustand</span>
+              <div class="projeto-acoes">
+                <a href="https://github.com/lleonardooalves/ecommerce-mobile-app" target="_blank" rel="noopener">Ver no GitHub →</a>
               </div>
             </div>
           </article>
 
-          <!-- Projeto 3 – App de Delivery de Comida -->
-          <article class="projeto-card">
+          <article class="projeto-card revelar">
             <div class="projeto-imagem projeto-img-3">
               <div class="projeto-overlay">
                 <a href="https://github.com/lleonardooalves/food-delivery-app" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
@@ -365,38 +547,43 @@
             <div class="projeto-info">
               <h3>App de Delivery de Comida</h3>
               <p>
-                Aplicação mobile para pedido e entrega de refeições. Desenvolvida com React Native e JavaScript,
-                com integração ao Firebase para autenticação e gerenciamento de pedidos.
+                Aplicação mobile para pedido e entrega de refeições, com navegação entre
+                categorias e componentes reutilizáveis. Desenvolvida em equipe com React
+                Native e JavaScript.
               </p>
               <div class="projeto-tags">
                 <span class="tag">React Native</span>
                 <span class="tag">JavaScript</span>
-                <span class="tag">Team</span>
+                <span class="tag">Trabalho em equipe</span>
+              </div>
+              <div class="projeto-acoes">
+                <a href="https://github.com/lleonardooalves/food-delivery-app" target="_blank" rel="noopener">Ver no GitHub →</a>
               </div>
             </div>
-              
-
           </article>
 
-          <!-- Projeto 4 – Portfólio Web -->
-          <article class="projeto-card">
+          <article class="projeto-card revelar">
             <div class="projeto-imagem projeto-img-4">
               <div class="projeto-overlay">
                 <a href="https://lleonardooalves.github.io/" target="_blank" rel="noopener" class="projeto-link">Ver ao vivo</a>
-                <a href="https://github.com/lleonardooalves/lleonardooalves.github.io" target="_blank" rel="noopener" class="projeto-link">Ver no GitHub</a>
+                <a href="https://github.com/lleonardooalves/lleonardooalves.github.io" target="_blank" rel="noopener" class="projeto-link">GitHub</a>
               </div>
             </div>
             <div class="projeto-info">
               <h3>Portfólio Pessoal Web</h3>
               <p>
                 Este portfólio! Desenvolvido com HTML5, CSS3 puro e JavaScript vanilla,
-                sem nenhum framework. Single page com tema claro/escuro, formulário
-                validado e menu responsivo.
+                sem nenhum framework. Single page com tema claro/escuro persistido,
+                formulário validado, animações ao rolar e menu responsivo.
               </p>
               <div class="projeto-tags">
                 <span class="tag">HTML5</span>
                 <span class="tag">CSS3</span>
                 <span class="tag">JavaScript</span>
+                <span class="tag">GitHub Pages</span>
+              </div>
+              <div class="projeto-acoes">
+                <a href="https://github.com/lleonardooalves/lleonardooalves.github.io" target="_blank" rel="noopener">Ver no GitHub →</a>
               </div>
             </div>
           </article>
@@ -405,11 +592,7 @@
       </div>
     </section>
 
-    <!-- ========================================================
-         SEÇÃO 4 – CONTATO
-         Formulário com validação obrigatória em JavaScript
-    ======================================================== -->
-    <section id="contato" class="secao secao-alternada">
+    <section id="contato" class="secao">
       <div class="container">
         <h2 class="secao-titulo">Contato</h2>
         <p class="secao-descricao">
@@ -418,20 +601,19 @@
 
         <div class="contato-grid">
 
-          <!-- Informações de contato -->
           <div class="contato-info">
             <div class="contato-item">
               <span class="contato-icone">📧</span>
               <div>
                 <strong>E-mail</strong>
-                <p>leonardo1029leonardo1029@gmail.com</p>
+                <p><a href="mailto:leonardo1029leonardo1029@gmail.com">leonardo1029leonardo1029@gmail.com</a></p>
               </div>
             </div>
             <div class="contato-item">
               <span class="contato-icone">📱</span>
               <div>
                 <strong>WhatsApp</strong>
-                <p>+55 (54) 99994-6362</p>
+                <p><a href="https://wa.me/5554999946362" target="_blank" rel="noopener">+55 (54) 99994-6362</a></p>
               </div>
             </div>
             <div class="contato-item">
@@ -457,10 +639,9 @@
             </div>
           </div>
 
-          <!-- Formulário de contato validado via JavaScript -->
+          <!-- novalidate desliga a validação nativa: quem valida é o js/main.js -->
           <form id="formContato" class="formulario" novalidate>
 
-            <!-- Campo Nome -->
             <div class="campo-grupo">
               <label for="nome">Nome *</label>
               <input
@@ -470,11 +651,9 @@
                 placeholder="Seu nome completo"
                 autocomplete="name"
               />
-              <!-- Mensagem de erro exibida via JS quando campo for inválido -->
               <span class="erro" id="erroNome"></span>
             </div>
 
-            <!-- Campo E-mail -->
             <div class="campo-grupo">
               <label for="email">E-mail *</label>
               <input
@@ -487,7 +666,6 @@
               <span class="erro" id="erroEmail"></span>
             </div>
 
-            <!-- Campo Mensagem -->
             <div class="campo-grupo">
               <label for="mensagem">Mensagem *</label>
               <textarea
@@ -508,23 +686,26 @@
 
   </main>
 
+  <!-- O texto e o href do mailto são montados pelo JS com os dados do formulário -->
   <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
     <div class="modal-caixa">
       <div class="modal-icone">✅</div>
-      <h3 id="modalTitulo">Mensagem enviada!</h3>
-      <!-- O texto abaixo é atualizado dinamicamente pelo JS com o nome do visitante -->
+      <h3 id="modalTitulo">Mensagem pronta!</h3>
       <p id="modalTexto">Obrigado pelo contato! Responderei em breve.</p>
-      <button id="btnFecharModal" class="btn-enviar">Fechar</button>
+      <a id="modalMailto" class="btn-enviar" href="mailto:leonardo1029leonardo1029@gmail.com">Abrir no meu e-mail</a>
+      <button id="btnFecharModal" class="btn-secundario">Fechar</button>
     </div>
   </div>
   <div id="modalFundo" class="modal-fundo"></div>
 
-  <!-- Rodapé -->
   <footer class="rodape">
-    <p>&copy; 2026 Leonardo dos Santos Alves · Desenvolvido com HTML5, CSS3 e JavaScript</p>
+    <p>
+      &copy; <span id="anoAtual">2026</span> Leonardo dos Santos Alves ·
+      Desenvolvido com HTML5, CSS3 e JavaScript puro
+    </p>
   </footer>
 
-  <!-- JS carregado ao final para não bloquear o renderizador -->
+  <!-- Script no fim do body para não bloquear a renderização -->
   <script src="js/main.js"></script>
 </body>
 </html>

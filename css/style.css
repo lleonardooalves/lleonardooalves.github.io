@@ -1,7 +1,4 @@
-/* ============================================================
-   VARIÁVEIS DE TEMA – claro e escuro
-   Alteradas via JavaScript ao clicar no botão de tema
-============================================================ */
+/* === VARIÁVEIS DE TEMA === */
 :root {
   --cor-primaria:    #2563eb;
   --cor-secundaria:  #1e40af;
@@ -19,7 +16,6 @@
   --transicao:       0.3s ease;
 }
 
-/* Sobrescreve as variáveis quando o tema escuro está ativo */
 body.tema-escuro {
   --cor-fundo:       #0f172a;
   --cor-fundo-alt:   #1e293b;
@@ -31,9 +27,7 @@ body.tema-escuro {
   --sombra-hover:    0 8px 30px rgba(59, 130, 246, 0.3);
 }
 
-/* ============================================================
-   RESET E BASE
-============================================================ */
+/* === RESET E BASE === */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -41,9 +35,8 @@ body.tema-escuro {
 }
 
 html {
-  /* Rolagem suave ao clicar nas âncoras do menu */
   scroll-behavior: smooth;
-  /* Compensa a altura do cabeçalho fixo ao navegar por âncoras */
+  /* Compensa a altura do cabeçalho fixo (68px) ao navegar por âncoras */
   scroll-padding-top: 70px;
 }
 
@@ -64,11 +57,18 @@ a {
 a:hover { color: var(--cor-destaque); text-decoration: underline; }
 
 img  { max-width: 100%; display: block; }
-ul   { list-style: none; }
+ul, ol { list-style: none; }
 
-/* ============================================================
-   CABEÇALHO / NAVEGAÇÃO FIXA
-============================================================ */
+/* Foco visível para quem navega pelo teclado (acessibilidade) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+/* === CABEÇALHO / NAVEGAÇÃO FIXA === */
 #cabecalho {
   position: fixed;
   top: 0; left: 0; right: 0;
@@ -105,9 +105,9 @@ ul   { list-style: none; }
 }
 
 .nav-link {
-  padding: 0.4rem 0.75rem;
+  padding: 0.4rem 0.7rem;
   border-radius: 6px;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   color: var(--cor-texto);
   transition: background-color var(--transicao), color var(--transicao);
   text-decoration: none;
@@ -121,7 +121,6 @@ ul   { list-style: none; }
   text-decoration: none;
 }
 
-/* Botão de alternância de tema */
 .btn-tema {
   background: transparent;
   border: 1.5px solid var(--cor-borda);
@@ -139,7 +138,6 @@ ul   { list-style: none; }
   color: var(--cor-primaria);
 }
 
-/* Botão hambúrguer – visível apenas em telas pequenas */
 .hamburguer {
   display: none;
   flex-direction: column;
@@ -159,14 +157,12 @@ ul   { list-style: none; }
   transition: transform var(--transicao), opacity var(--transicao);
 }
 
-/* Animação do ícone hambúrguer → X quando o menu está aberto */
+/* Ícone hambúrguer vira X: as barras se cruzam e a do meio some */
 .hamburguer.aberto span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
 .hamburguer.aberto span:nth-child(2) { opacity: 0; }
 .hamburguer.aberto span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
 
-/* ============================================================
-   SEÇÃO HERO
-============================================================ */
+/* === SEÇÃO HERO === */
 .hero {
   min-height: 100vh;
   display: flex;
@@ -179,7 +175,6 @@ ul   { list-style: none; }
   overflow: hidden;
 }
 
-/* Círculo decorativo de fundo */
 .hero-circulo {
   position: absolute;
   width: 700px;
@@ -219,10 +214,29 @@ ul   { list-style: none; }
   font-size: 0.95rem;
   color: rgba(255, 255, 255, 0.65);
   letter-spacing: 0.03em;
+  margin-bottom: 1.75rem;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
   margin-bottom: 2.25rem;
 }
 
-/* Dois botões lado a lado no hero */
+.hero-badges li {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50px;
+  padding: 0.3rem 0.85rem;
+  backdrop-filter: blur(4px);
+}
+
 .hero-botoes {
   display: flex;
   gap: 1rem;
@@ -249,7 +263,6 @@ ul   { list-style: none; }
   color: var(--cor-secundaria);
 }
 
-/* Variante contorno (outline) do botão do hero */
 .btn-hero-outline {
   background: transparent;
   color: #fff;
@@ -262,9 +275,7 @@ ul   { list-style: none; }
   border-color: #fff;
 }
 
-/* ============================================================
-   SEÇÕES GENÉRICAS
-============================================================ */
+/* === SEÇÕES GENÉRICAS === */
 .secao {
   padding: 5rem 1.5rem;
   background-color: var(--cor-fundo);
@@ -287,7 +298,6 @@ ul   { list-style: none; }
   color: var(--cor-texto);
 }
 
-/* Linha decorativa abaixo do título */
 .secao-titulo::after {
   content: '';
   display: block;
@@ -301,7 +311,8 @@ ul   { list-style: none; }
 .secao-descricao {
   text-align: center;
   color: var(--cor-texto-suave);
-  max-width: 600px;
+  max-width: 620px;
+  /* Margem negativa: sobe a descrição para junto do título */
   margin: -1.5rem auto 2.5rem;
 }
 
@@ -312,9 +323,25 @@ ul   { list-style: none; }
   color: var(--cor-texto);
 }
 
-/* ============================================================
-   SOBRE MIM
-============================================================ */
+/* Estado inicial da animação de entrada; o JS adiciona .visivel ao rolar */
+.revelar {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.revelar.visivel {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .revelar { opacity: 1; transform: none; transition: none; }
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* === SOBRE MIM === */
 .sobre-grid {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -322,7 +349,6 @@ ul   { list-style: none; }
   align-items: start;
 }
 
-/* Avatar circular com foto */
 .avatar-placeholder {
   width: 170px;
   height: 170px;
@@ -333,17 +359,16 @@ ul   { list-style: none; }
   color: #fff;
   flex-shrink: 0;
   box-shadow: var(--sombra-hover);
-  overflow: hidden;          /* recorta a imagem no formato circular */
+  overflow: hidden;
 }
 
 .avatar-placeholder img {
   width: 100%;
   height: 100%;
-  object-fit: cover;         /* preenche sem distorcer */
+  object-fit: cover;
   display: block;
 }
 
-/* Links sociais abaixo do avatar */
 .avatar-links {
   display: flex;
   flex-direction: column;
@@ -371,13 +396,13 @@ ul   { list-style: none; }
   text-decoration: none;
 }
 
-/* Texto de apresentação */
 .sobre-texto p {
   color: var(--cor-texto-suave);
   margin-bottom: 1rem;
 }
 
-/* Tabela de info pessoal */
+.sobre-texto p strong { color: var(--cor-texto); }
+
 .sobre-info {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -392,8 +417,6 @@ ul   { list-style: none; }
 .sobre-info li { font-size: 0.9rem; color: var(--cor-texto-suave); }
 .sobre-info li strong { color: var(--cor-texto); }
 
-/* Barras de habilidade */
-.habilidades h3,
 .experiencia h3 {
   font-size: 1.05rem;
   font-weight: 700;
@@ -401,36 +424,6 @@ ul   { list-style: none; }
   color: var(--cor-texto);
 }
 
-.habilidades { margin-bottom: 2rem; }
-
-.habilidade-item {
-  margin-bottom: 0.85rem;
-}
-
-.habilidade-item span {
-  display: block;
-  font-size: 0.88rem;
-  color: var(--cor-texto-suave);
-  margin-bottom: 0.3rem;
-}
-
-.barra-fundo {
-  background-color: var(--cor-borda);
-  border-radius: 50px;
-  height: 8px;
-  overflow: hidden;
-}
-
-/* A barra começa em 0% e anima até o valor em data-largura via JS */
-.barra-progresso {
-  height: 100%;
-  background: linear-gradient(90deg, var(--cor-primaria), #7c3aed);
-  border-radius: 50px;
-  width: 0;
-  transition: width 1.2s ease;
-}
-
-/* Cards de experiência profissional */
 .exp-item {
   background-color: var(--cor-superficie);
   border: 1px solid var(--cor-borda);
@@ -478,15 +471,82 @@ ul   { list-style: none; }
   color: var(--cor-texto-suave);
 }
 
-/* ============================================================
-   FORMAÇÃO – LINHA DO TEMPO
-============================================================ */
+/* === STACK === */
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.stack-card {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 1.5rem;
+  box-shadow: var(--sombra);
+  /* opacity entra na lista para não anular a transição de .revelar */
+  transition: transform var(--transicao), box-shadow var(--transicao),
+              opacity 0.6s ease;
+}
+
+.stack-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--sombra-hover);
+}
+
+.stack-cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.stack-icone {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.stack-card h3 {
+  font-size: 1.08rem;
+  color: var(--cor-texto);
+}
+
+.stack-descricao {
+  font-size: 0.88rem;
+  color: var(--cor-texto-suave);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.stack-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chip {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 50px;
+  color: var(--cor-secundaria);
+  background-color: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.22);
+}
+
+body.tema-escuro .chip {
+  color: #bfdbfe;
+  background-color: rgba(59, 130, 246, 0.14);
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+/* === FORMAÇÃO – LINHA DO TEMPO === */
 .timeline {
   position: relative;
   padding-left: 2rem;
 }
 
-/* Linha vertical da timeline */
+/* Linha vertical que liga os itens */
 .timeline::before {
   content: '';
   position: absolute;
@@ -501,7 +561,7 @@ ul   { list-style: none; }
   margin-bottom: 2rem;
 }
 
-/* Ponto colorido na linha */
+/* Ponto sobre a linha: a borda na cor do fundo cria o anel externo */
 .timeline-ponto {
   position: absolute;
   left: -26px;
@@ -510,7 +570,7 @@ ul   { list-style: none; }
   height: 16px;
   border-radius: 50%;
   background: var(--cor-primaria);
-  border: 3px solid var(--cor-fundo-alt);
+  border: 3px solid var(--cor-fundo);
   box-shadow: 0 0 0 3px var(--cor-primaria);
 }
 
@@ -545,7 +605,6 @@ ul   { list-style: none; }
 
 .timeline-conteudo p { font-size: 0.92rem; color: var(--cor-texto-suave); }
 
-/* Cards de certificações */
 .cursos-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -558,7 +617,8 @@ ul   { list-style: none; }
   border-radius: var(--raio);
   padding: 1.5rem;
   text-align: center;
-  transition: transform var(--transicao), box-shadow var(--transicao);
+  transition: transform var(--transicao), box-shadow var(--transicao),
+              opacity 0.6s ease;
   box-shadow: var(--sombra);
 }
 
@@ -587,12 +647,22 @@ ul   { list-style: none; }
   font-weight: 600;
 }
 
+/* Variante para o que está em andamento, e não concluído */
+.curso-badge.badge-pratica {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
 body.tema-escuro .curso-badge {
   background-color: #14532d;
   color: #86efac;
 }
 
-/* Idiomas */
+body.tema-escuro .curso-badge.badge-pratica {
+  background-color: #1e3a8a;
+  color: #bfdbfe;
+}
+
 .idiomas-grid {
   display: flex;
   gap: 1.25rem;
@@ -614,9 +684,178 @@ body.tema-escuro .curso-badge {
 .idioma-nome  { display: block; font-weight: 600; color: var(--cor-texto); }
 .idioma-nivel { font-size: 0.82rem; color: var(--cor-texto-suave); }
 
-/* ============================================================
-   PORTFÓLIO – CARDS DE PROJETOS
-============================================================ */
+/* === PORTFÓLIO – PROJETO EM DESTAQUE === */
+.projeto-destaque {
+  position: relative;
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-top: 4px solid var(--cor-primaria);
+  border-radius: var(--raio);
+  padding: 2rem;
+  box-shadow: var(--sombra);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.destaque-selo {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--cor-primaria), #7c3aed);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.85rem;
+  border-radius: 50px;
+  margin-bottom: 1rem;
+}
+
+.destaque-conteudo {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.destaque-texto h3 {
+  font-size: 1.45rem;
+  color: var(--cor-texto);
+  margin-bottom: 0.75rem;
+}
+
+.destaque-texto p {
+  font-size: 0.93rem;
+  color: var(--cor-texto-suave);
+  margin-bottom: 0.9rem;
+}
+
+.destaque-texto p strong { color: var(--cor-texto); }
+
+.destaque-features {
+  margin: 0 0 1.25rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.destaque-features li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--cor-texto-suave);
+  line-height: 1.5;
+}
+
+.destaque-features li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--cor-primaria);
+  font-weight: 700;
+}
+
+.destaque-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.25rem 0 1rem;
+}
+
+.btn-link {
+  display: inline-block;
+  padding: 0.6rem 1.25rem;
+  border: 1.5px solid var(--cor-primaria);
+  border-radius: 50px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--cor-primaria);
+  background: transparent;
+  transition: all var(--transicao);
+  text-decoration: none;
+}
+
+.btn-link:hover {
+  background: var(--cor-primaria);
+  color: #fff;
+  text-decoration: none;
+}
+
+.btn-link-primario {
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.btn-link-primario:hover {
+  background: var(--cor-secundaria);
+  border-color: var(--cor-secundaria);
+  color: #fff;
+}
+
+/* !important necessário para vencer a regra genérica .destaque-texto p */
+.nota-api {
+  font-size: 0.82rem !important;
+  color: var(--cor-texto-suave);
+  background-color: var(--cor-fundo-alt);
+  border: 1px dashed var(--cor-borda);
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  margin-bottom: 0 !important;
+}
+
+.destaque-arquitetura {
+  background-color: var(--cor-fundo-alt);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 1.25rem;
+}
+
+.destaque-arquitetura h4 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cor-texto-suave);
+  margin-bottom: 1rem;
+}
+
+.arquitetura-fluxo {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.arquitetura-fluxo li {
+  position: relative;
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-left: 3px solid var(--cor-primaria);
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+}
+
+/* Seta desenhada no vão entre uma camada e a seguinte */
+.arquitetura-fluxo li:not(:last-child)::after {
+  content: '↓';
+  position: absolute;
+  left: 50%;
+  bottom: -0.72rem;
+  transform: translateX(-50%);
+  font-size: 0.85rem;
+  line-height: 1;
+  color: var(--cor-primaria);
+}
+
+.arq-camada {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--cor-texto);
+}
+
+.arq-detalhe {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--cor-texto-suave);
+  line-height: 1.4;
+}
+
+/* === PORTFÓLIO – CARDS DE PROJETOS === */
 .projetos-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -629,7 +868,8 @@ body.tema-escuro .curso-badge {
   border-radius: var(--raio);
   overflow: hidden;
   box-shadow: var(--sombra);
-  transition: transform var(--transicao), box-shadow var(--transicao);
+  transition: transform var(--transicao), box-shadow var(--transicao),
+              opacity 0.6s ease;
 }
 
 .projeto-card:hover {
@@ -637,9 +877,8 @@ body.tema-escuro .curso-badge {
   box-shadow: var(--sombra-hover);
 }
 
-/* Área de capa de cada projeto com gradientes distintos */
 .projeto-imagem {
-  height: 180px;
+  height: 160px;
   position: relative;
   overflow: hidden;
 }
@@ -649,7 +888,7 @@ body.tema-escuro .curso-badge {
 .projeto-img-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
 .projeto-img-4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
 
-/* Overlay com link que aparece ao hover */
+/* Overlay só aparece no hover/foco; no touch o acesso é pelo .projeto-acoes */
 .projeto-overlay {
   position: absolute;
   inset: 0;
@@ -662,13 +901,15 @@ body.tema-escuro .curso-badge {
   transition: opacity var(--transicao);
 }
 
-.projeto-card:hover .projeto-overlay { opacity: 1; }
+.projeto-card:hover .projeto-overlay,
+.projeto-card:focus-within .projeto-overlay { opacity: 1; }
 
 .projeto-link {
-  padding: 0.6rem 1.5rem;
+  padding: 0.55rem 1.25rem;
   border: 2px solid #fff;
   border-radius: 50px;
   color: #fff;
+  font-size: 0.85rem;
   font-weight: 600;
   transition: background-color var(--transicao), color var(--transicao);
   text-decoration: none;
@@ -706,9 +947,20 @@ body.tema-escuro .curso-badge {
   color: var(--cor-texto-suave);
 }
 
-/* ============================================================
-   CONTATO – FORMULÁRIO
-============================================================ */
+/* Link sempre visível: garante o acesso em telas sem hover */
+.projeto-acoes {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--cor-borda);
+}
+
+.projeto-acoes a {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--cor-primaria);
+}
+
+/* === CONTATO – FORMULÁRIO === */
 .contato-grid {
   display: grid;
   grid-template-columns: 1fr 1.6fr;
@@ -726,6 +978,7 @@ body.tema-escuro .curso-badge {
 .contato-icone { font-size: 1.5rem; flex-shrink: 0; margin-top: 2px; }
 .contato-item strong { display: block; color: var(--cor-texto); margin-bottom: 0.15rem; }
 .contato-item p, .contato-item a { font-size: 0.92rem; color: var(--cor-texto-suave); }
+.contato-item a:hover { color: var(--cor-primaria); }
 
 .formulario {
   background-color: var(--cor-superficie);
@@ -765,7 +1018,7 @@ body.tema-escuro .curso-badge {
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-/* Campo inválido recebe borda vermelha via JS */
+/* Classe aplicada pelo JS quando a validação falha */
 .campo-grupo input.invalido,
 .campo-grupo textarea.invalido {
   border-color: var(--cor-erro);
@@ -773,7 +1026,7 @@ body.tema-escuro .curso-badge {
 
 .campo-grupo textarea { resize: vertical; min-height: 130px; }
 
-/* Mensagens de erro renderizadas via JS */
+/* min-height reserva o espaço da mensagem para o layout não pular */
 .erro {
   display: block;
   font-size: 0.82rem;
@@ -783,6 +1036,7 @@ body.tema-escuro .curso-badge {
 }
 
 .btn-enviar {
+  display: block;
   width: 100%;
   padding: 0.9rem;
   background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
@@ -791,6 +1045,8 @@ body.tema-escuro .curso-badge {
   border-radius: 8px;
   font-size: 1rem;
   font-weight: 700;
+  font-family: inherit;
+  text-align: center;
   cursor: pointer;
   transition: transform var(--transicao), box-shadow var(--transicao);
 }
@@ -798,13 +1054,35 @@ body.tema-escuro .curso-badge {
 .btn-enviar:hover {
   transform: translateY(-2px);
   box-shadow: var(--sombra-hover);
+  color: #fff;
+  text-decoration: none;
 }
 
 .btn-enviar:active { transform: translateY(0); }
 
-/* ============================================================
-   MODAL DE CONFIRMAÇÃO
-============================================================ */
+.btn-secundario {
+  display: block;
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  background: transparent;
+  border: 1.5px solid var(--cor-borda);
+  border-radius: 8px;
+  color: var(--cor-texto-suave);
+  font-size: 0.92rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all var(--transicao);
+}
+
+.btn-secundario:hover {
+  border-color: var(--cor-primaria);
+  color: var(--cor-primaria);
+}
+
+/* === MODAL DE CONFIRMAÇÃO === */
+/* Oculto por padrão; o JS adiciona .visivel para exibir */
 .modal {
   position: fixed;
   inset: 0;
@@ -813,7 +1091,6 @@ body.tema-escuro .curso-badge {
   align-items: center;
   justify-content: center;
   padding: 1rem;
-  /* Oculto por padrão – JS adiciona a classe 'visivel' */
   opacity: 0;
   pointer-events: none;
   transition: opacity var(--transicao);
@@ -844,7 +1121,6 @@ body.tema-escuro .curso-badge {
 .modal-caixa h3 { font-size: 1.4rem; margin-bottom: 0.5rem; color: var(--cor-texto); }
 .modal-caixa p  { color: var(--cor-texto-suave); margin-bottom: 1.5rem; }
 
-/* Fundo escurecido atrás do modal */
 .modal-fundo {
   position: fixed;
   inset: 0;
@@ -861,9 +1137,7 @@ body.tema-escuro .curso-badge {
   pointer-events: auto;
 }
 
-/* ============================================================
-   RODAPÉ
-============================================================ */
+/* === RODAPÉ === */
 .rodape {
   text-align: center;
   padding: 1.5rem;
@@ -873,15 +1147,16 @@ body.tema-escuro .curso-badge {
   font-size: 0.88rem;
 }
 
-/* ============================================================
-   RESPONSIVIDADE – TELAS MENORES QUE 768px
-============================================================ */
+/* === RESPONSIVIDADE === */
+@media (max-width: 900px) {
+  .destaque-conteudo { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 768px) {
 
-  /* Exibe o botão hambúrguer */
   .hamburguer { display: flex; }
 
-  /* Menu recolhido em mobile por padrão */
+  /* Menu recolhido: clip-path esconde sem tirar do fluxo, permitindo animar */
   .nav-links {
     position: absolute;
     top: 68px;
@@ -897,7 +1172,7 @@ body.tema-escuro .curso-badge {
     transition: clip-path 0.35s ease;
   }
 
-  /* JS adiciona a classe 'aberto' para expandir o menu */
+  /* Classe adicionada pelo JS ao abrir o menu */
   .nav-links.aberto {
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
     pointer-events: auto;
@@ -912,7 +1187,6 @@ body.tema-escuro .curso-badge {
 
   .btn-tema { border: none; }
 
-  /* Empilha a seção sobre mim */
   .sobre-grid {
     grid-template-columns: 1fr;
     justify-items: center;
@@ -920,7 +1194,6 @@ body.tema-escuro .curso-badge {
 
   .avatar-links { flex-direction: row; justify-content: center; }
 
-  /* Empilha o contato */
   .contato-grid {
     grid-template-columns: 1fr;
   }
@@ -929,6 +1202,9 @@ body.tema-escuro .curso-badge {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  .projeto-destaque { padding: 1.5rem; }
+  .destaque-links .btn-link { flex: 1 1 100%; text-align: center; }
 }
 
 @media (max-width: 480px) {
@@ -937,4 +1213,6 @@ body.tema-escuro .curso-badge {
   .projetos-grid { grid-template-columns: 1fr; }
   .cursos-grid   { grid-template-columns: 1fr 1fr; }
   .hero-botoes   { flex-direction: column; align-items: center; }
+  .hero-badges li { font-size: 0.72rem; padding: 0.25rem 0.7rem; }
+  .destaque-texto h3 { font-size: 1.2rem; }
 }
