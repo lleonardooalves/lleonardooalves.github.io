@@ -855,6 +855,97 @@ body.tema-escuro .curso-badge.badge-pratica {
   line-height: 1.4;
 }
 
+/* Selos lado a lado no topo do destaque (tipo do projeto + andamento) */
+.destaque-selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.destaque-selos .destaque-selo { margin-bottom: 0; }
+
+.destaque-selo-andamento { background: linear-gradient(135deg, #d97706, #ea580c); }
+.destaque-selo-pronto    { background: linear-gradient(135deg, #059669, #10b981); }
+
+/* Segundo destaque: mesmo card, com espaço do primeiro e borda mais discreta */
+.projeto-destaque-secundario {
+  margin-top: 2rem;
+  border-top-color: var(--cor-destaque);
+}
+
+.destaque-texto code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  background-color: var(--cor-fundo-alt);
+  border: 1px solid var(--cor-borda);
+  border-radius: 4px;
+  padding: 0.05rem 0.35rem;
+  color: var(--cor-texto);
+}
+
+.destaque-repos {
+  font-size: 0.88rem !important;
+  margin-top: -0.25rem;
+}
+
+/* Coluna lateral: empilha arquitetura, andamento e galeria */
+.destaque-lateral {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.destaque-status {
+  background-color: var(--cor-fundo-alt);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 1.25rem;
+}
+
+.destaque-status h4 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cor-texto-suave);
+  margin-bottom: 0.75rem;
+}
+
+.destaque-status ul { display: grid; gap: 0.5rem; }
+
+.destaque-status li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.88rem;
+  color: var(--cor-texto);
+}
+
+.status-ponto {
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.status-pronto    { background: #10b981; }
+.status-andamento { background: #f59e0b; }
+
+/* Prints do app: três telas de celular lado a lado */
+.destaque-galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+}
+
+.destaque-galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid var(--cor-borda);
+  box-shadow: var(--sombra);
+  background-color: #0b0f17;
+}
+
 /* === PORTFÓLIO – CARDS DE PROJETOS === */
 .projetos-grid {
   display: grid;
@@ -1150,6 +1241,7 @@ body.tema-escuro .curso-badge.badge-pratica {
 /* === RESPONSIVIDADE === */
 @media (max-width: 900px) {
   .destaque-conteudo { grid-template-columns: 1fr; }
+  .destaque-galeria  { max-width: 420px; }
 }
 
 @media (max-width: 768px) {
