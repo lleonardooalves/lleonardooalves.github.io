@@ -6,7 +6,7 @@
 
   <title>Leonardo dos Santos Alves – Desenvolvedor Full Stack</title>
 
-  <meta name="description" content="Portfólio de Leonardo dos Santos Alves – desenvolvedor full stack com foco em React Native, TypeScript, NestJS, Prisma e PostgreSQL, com background em QA Automation." />
+  <meta name="description" content="Portfólio de Leonardo dos Santos Alves – desenvolvedor full stack com foco em React Native, TypeScript, NestJS, Prisma e PostgreSQL, com background em QA Automation. Projetos: Navalha e Squad Builder." />
   <meta name="author" content="Leonardo dos Santos Alves" />
   <link rel="canonical" href="https://lleonardooalves.github.io/" />
   <meta name="theme-color" content="#2563eb" />
@@ -15,7 +15,7 @@
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:url" content="https://lleonardooalves.github.io/" />
   <meta property="og:title" content="Leonardo dos Santos Alves – Desenvolvedor Full Stack" />
-  <meta property="og:description" content="Mobile em React Native, APIs em NestJS + Prisma + PostgreSQL e qualidade automatizada. Veja os projetos." />
+  <meta property="og:description" content="Mobile em React Native, APIs em NestJS + Prisma + PostgreSQL e qualidade automatizada. Veja o Navalha e o Squad Builder." />
   <meta property="og:image" content="https://lleonardooalves.github.io/assets/avatar.jpg" />
   <meta name="twitter:card" content="summary" />
 
@@ -112,11 +112,12 @@
               produção.
             </p>
             <p>
-              Meu projeto mais recente resume bem isso: o <strong>Squad Builder</strong> nasceu
-              como um app com dados mockados e virou um produto full stack de verdade — app em
-              React Native consumindo uma API própria, com banco relacional, migrations,
-              regras de negócio validadas no servidor, controle de acesso por papel e
-              documentação Swagger publicada.
+              Hoje estou construindo o <strong>Navalha</strong>, um sistema de agendamento para
+              uma barbearia real: API em NestJS com PostgreSQL, que impede reserva dupla no
+              próprio banco, sessões com refresh token e testes e2e rodando no CI, e um app em
+              React Native para clientes e barbeiros. Antes dele veio o
+              <strong>Squad Builder</strong>, que nasceu como um app com dados mockados e virou
+              um produto full stack com app, versão web e API própria em produção.
             </p>
             <p>
               Atualmente trabalho como Quality Engineer na Spread Tecnologia, onde lidero
@@ -200,6 +201,9 @@
               <li class="chip">TypeScript</li>
               <li class="chip">React</li>
               <li class="chip">Zustand</li>
+              <li class="chip">React Query</li>
+              <li class="chip">React Hook Form · zod</li>
+              <li class="chip">Vite</li>
               <li class="chip">Redux</li>
               <li class="chip">React Navigation</li>
               <li class="chip">Reanimated</li>
@@ -222,8 +226,9 @@
               <li class="chip">TypeScript</li>
               <li class="chip">API REST</li>
               <li class="chip">Prisma ORM</li>
-              <li class="chip">JWT · Passport</li>
-              <li class="chip">bcrypt</li>
+              <li class="chip">JWT · refresh token</li>
+              <li class="chip">Passport</li>
+              <li class="chip">argon2 · bcrypt</li>
               <li class="chip">class-validator</li>
               <li class="chip">Swagger / OpenAPI</li>
             </ul>
@@ -235,8 +240,8 @@
               <h3>Banco de dados &amp; Infra</h3>
             </div>
             <p class="stack-descricao">
-              Modelagem relacional com migrations versionadas, banco em container no
-              desenvolvimento e gerenciado em produção.
+              Modelagem relacional com migrations versionadas, restrições que garantem regras
+              no próprio banco, Postgres em container no desenvolvimento e gerenciado em produção.
             </p>
             <ul class="stack-lista">
               <li class="chip">PostgreSQL</li>
@@ -244,6 +249,7 @@
               <li class="chip">Docker · Compose</li>
               <li class="chip">Neon</li>
               <li class="chip">Render</li>
+              <li class="chip">Vercel</li>
               <li class="chip">AWS Cloud</li>
               <li class="chip">Variáveis de ambiente</li>
             </ul>
@@ -255,15 +261,17 @@
               <h3>QA &amp; Testes</h3>
             </div>
             <p class="stack-descricao">
-              Automação web e mobile, testes de API e testes unitários das regras de negócio
-              rodando junto do pipeline.
+              Automação web e mobile, testes de API, testes unitários das regras de negócio e
+              testes e2e contra banco real, rodando junto do pipeline.
             </p>
             <ul class="stack-lista">
               <li class="chip">Java</li>
               <li class="chip">Selenium WebDriver</li>
               <li class="chip">Appium</li>
               <li class="chip">Jest</li>
+              <li class="chip">Supertest</li>
               <li class="chip">Testes unitários</li>
+              <li class="chip">Testes e2e</li>
               <li class="chip">Testes de API</li>
               <li class="chip">Postman</li>
             </ul>
@@ -281,9 +289,10 @@
             <ul class="stack-lista">
               <li class="chip">Git · GitHub</li>
               <li class="chip">Pull Requests</li>
+              <li class="chip">GitHub Actions</li>
               <li class="chip">Azure DevOps</li>
               <li class="chip">CI/CD</li>
-              <li class="chip">ESLint · Prettier</li>
+              <li class="chip">ESLint · oxlint · Prettier</li>
               <li class="chip">Scrum · Kanban</li>
             </ul>
           </article>
@@ -355,7 +364,7 @@
           <div class="curso-card revelar">
             <div class="curso-icone">🧩</div>
             <h4>Back-end Node.js · NestJS + Prisma</h4>
-            <p>Estudo aplicado na API do Squad Builder</p>
+            <p>Aplicado nas APIs do Squad Builder e do Navalha</p>
             <span class="curso-badge badge-pratica">Em prática</span>
           </div>
 
@@ -399,42 +408,134 @@
     <section id="portfolio" class="secao secao-alternada">
       <div class="container">
         <h2 class="secao-titulo">Portfólio</h2>
-        <p class="secao-descricao">Projetos profissionais e pessoais que fazem parte da minha trajetória.</p>
+        <p class="secao-descricao">Dois projetos full stack meus, do app ao banco, e outros que fazem parte da minha trajetória.</p>
 
-        <article class="projeto-destaque revelar">
-          <span class="destaque-selo">Projeto full stack</span>
+        <article class="projeto-destaque revelar" id="navalha">
+          <div class="destaque-selos">
+            <span class="destaque-selo">Projeto full stack</span>
+            <span class="destaque-selo destaque-selo-andamento">Em desenvolvimento · cliente real</span>
+          </div>
 
           <div class="destaque-conteudo">
             <div class="destaque-texto">
-              <h3>Squad Builder — App + API</h3>
+              <h3>Navalha — Agendamento para barbearias</h3>
+              <p>
+                Sistema de agendamento feito para uma barbearia real. O cliente marca horário
+                pelo app, o barbeiro organiza o próprio dia e o dono acompanha a agenda de toda a
+                equipe e encaixa quem chega sem marcar. A primeira versão da API está pronta e o
+                app mobile está em construção.
+              </p>
+              <p>
+                O foco foi resolver os problemas reais de uma agenda. Dois clientes não
+                conseguem pegar o mesmo horário, nem com requisições simultâneas: quem garante é
+                o <strong>próprio PostgreSQL</strong>, com uma restrição
+                <code>EXCLUDE USING gist</code>. E os horários livres não ficam guardados no
+                banco: são <strong>calculados a cada consulta</strong> por uma função pura, a
+                partir do expediente, dos bloqueios e dos agendamentos, no fuso da barbearia.
+              </p>
+
+              <ul class="destaque-features">
+                <li>Três papéis (cliente, barbeiro e dono), com guards e decorators por papel</li>
+                <li>Sessões com access token curto, refresh token com rotação e detecção de reuso</li>
+                <li>Pronto para várias barbearias: toda consulta filtra pela barbearia do token</li>
+                <li>Cancelar, concluir e renovar sessão com <code>UPDATE</code> condicional, sem corrida entre ações simultâneas</li>
+                <li>Regras configuráveis por barbearia: grade de horários, antecedência, prazo de cancelamento e tolerância de atraso</li>
+                <li>Mais de 40 testes e2e contra um Postgres real, e CI com lint, build e testes em todo pull request</li>
+                <li>App em Expo com os tipos da API gerados a partir do Swagger, React Query e formulários validados com zod</li>
+              </ul>
+
+              <div class="projeto-tags">
+                <span class="tag">NestJS</span>
+                <span class="tag">Prisma</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">JWT · argon2</span>
+                <span class="tag">Jest · Supertest</span>
+                <span class="tag">GitHub Actions</span>
+                <span class="tag">React Native</span>
+                <span class="tag">Expo Router</span>
+                <span class="tag">React Query</span>
+                <span class="tag">zod</span>
+              </div>
+
+              <div class="destaque-links">
+                <a href="https://github.com/lleonardooalves/navalha-api" target="_blank" rel="noopener" class="btn-link btn-link-primario">
+                  Código da API
+                </a>
+                <a href="https://github.com/lleonardooalves/navalha-mobile" target="_blank" rel="noopener" class="btn-link">
+                  Código do app
+                </a>
+              </div>
+            </div>
+
+            <aside class="destaque-lateral">
+              <div class="destaque-arquitetura" aria-label="Arquitetura do Navalha">
+                <h4>Arquitetura</h4>
+                <ol class="arquitetura-fluxo">
+                  <li>
+                    <span class="arq-camada">App mobile</span>
+                    <span class="arq-detalhe">React Native · Expo Router · React Query · zod</span>
+                  </li>
+                  <li>
+                    <span class="arq-camada">API REST</span>
+                    <span class="arq-detalhe">NestJS · JWT + refresh token · Swagger</span>
+                  </li>
+                  <li>
+                    <span class="arq-camada">Banco de dados</span>
+                    <span class="arq-detalhe">PostgreSQL · Prisma · restrição de exclusão</span>
+                  </li>
+                </ol>
+              </div>
+
+              <div class="destaque-status">
+                <h4>Andamento</h4>
+                <ul>
+                  <li><span class="status-ponto status-pronto" aria-hidden="true"></span>API: primeira versão pronta</li>
+                  <li><span class="status-ponto status-andamento" aria-hidden="true"></span>App do cliente: em construção</li>
+                  <li><span class="status-ponto status-andamento" aria-hidden="true"></span>Telas do barbeiro e do dono: próximas</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <article class="projeto-destaque projeto-destaque-secundario revelar" id="squad-builder">
+          <div class="destaque-selos">
+            <span class="destaque-selo">Projeto full stack</span>
+            <span class="destaque-selo destaque-selo-pronto">No ar</span>
+          </div>
+
+          <div class="destaque-conteudo">
+            <div class="destaque-texto">
+              <h3>Squad Builder — App, Web e API</h3>
               <p>
                 App de montar times de futebol que começou com dados mockados no dispositivo e
-                virou um produto full stack completo: o app em React Native consome uma API
-                própria em NestJS, com banco PostgreSQL, autenticação JWT e dados isolados por
-                usuário.
+                virou um produto full stack com três partes: o app em React Native, uma versão
+                web em React e uma API própria em NestJS que serve os dois, com banco
+                PostgreSQL, autenticação JWT e dados isolados por usuário.
               </p>
               <p>
                 As regras de formação (máximo de 11 jogadores e limite por posição) são
-                validadas <strong>no servidor</strong> — o app também valida, mas por
+                validadas <strong>no servidor</strong>. O app também valida, mas pela
                 experiência; o back-end valida para garantir a regra. Favoritos e times são
-                relações N:N com chave composta, o que impede duplicatas no próprio banco, e as
-                rotas de escrita do catálogo são restritas a administradores, com o papel lido
-                do banco a cada requisição.
+                relações N:N com chave composta, o que impede duplicatas no próprio banco, e só
+                administradores alteram o catálogo, com o papel lido do banco a cada requisição.
               </p>
 
               <ul class="destaque-features">
                 <li>Autenticação com JWT, bcrypt e rotas protegidas por guard</li>
                 <li>CRUD de jogadores com DTOs validados e atributos flexíveis por posição</li>
                 <li>Migrations versionadas com Prisma e seed do catálogo</li>
-                <li>Documentação Swagger gerada automaticamente a partir do código</li>
-                <li>Postgres em Docker no dev, Neon + Render em produção</li>
+                <li>Versão web com endereço próprio por jogador e aviso enquanto a API acorda</li>
+                <li>Postgres em Docker no dev; Neon, Render e Vercel em produção</li>
               </ul>
 
               <div class="projeto-tags">
                 <span class="tag">React Native</span>
                 <span class="tag">Expo Router</span>
-                <span class="tag">TypeScript</span>
                 <span class="tag">Zustand</span>
+                <span class="tag">React</span>
+                <span class="tag">Vite</span>
                 <span class="tag">NestJS</span>
                 <span class="tag">Prisma</span>
                 <span class="tag">PostgreSQL</span>
@@ -444,43 +545,57 @@
               </div>
 
               <div class="destaque-links">
-                <a href="https://squad-builder-api-ri3o.onrender.com/docs" target="_blank" rel="noopener" class="btn-link btn-link-primario">
+                <a href="https://squad-builder-web.vercel.app" target="_blank" rel="noopener" class="btn-link btn-link-primario">
+                  Abrir versão web
+                </a>
+                <a href="https://squad-builder-api-ri3o.onrender.com/docs" target="_blank" rel="noopener" class="btn-link">
                   API ao vivo (Swagger)
                 </a>
-                <a href="https://github.com/lleonardooalves/squad-builder" target="_blank" rel="noopener" class="btn-link">
-                  Código do app
-                </a>
-                <a href="https://github.com/lleonardooalves/squad-builder-backend" target="_blank" rel="noopener" class="btn-link">
-                  Código da API
-                </a>
               </div>
+              <p class="destaque-repos">
+                Código:
+                <a href="https://github.com/lleonardooalves/squad-builder" target="_blank" rel="noopener">app</a> ·
+                <a href="https://github.com/lleonardooalves/squad-builder-web" target="_blank" rel="noopener">web</a> ·
+                <a href="https://github.com/lleonardooalves/squad-builder-backend" target="_blank" rel="noopener">API</a>
+              </p>
 
               <p class="nota-api">
-                ⏱️ A API roda no plano gratuito do Render, que hiberna após 15 minutos de
-                inatividade — a primeira requisição pode levar cerca de um minuto.
+                ⏱️ A API roda no plano gratuito do Render, que hiberna após 15 minutos parada. A
+                primeira requisição pode levar cerca de um minuto.
               </p>
             </div>
 
-            <aside class="destaque-arquitetura" aria-label="Arquitetura do projeto">
-              <h4>Arquitetura</h4>
-              <ol class="arquitetura-fluxo">
-                <li>
-                  <span class="arq-camada">App mobile</span>
-                  <span class="arq-detalhe">React Native · Expo Router · Zustand</span>
-                </li>
-                <li>
-                  <span class="arq-camada">API REST</span>
-                  <span class="arq-detalhe">NestJS · JWT · class-validator · Swagger</span>
-                </li>
-                <li>
-                  <span class="arq-camada">Banco de dados</span>
-                  <span class="arq-detalhe">PostgreSQL · Prisma · migrations</span>
-                </li>
-                <li>
-                  <span class="arq-camada">Produção</span>
-                  <span class="arq-detalhe">Render (API) · Neon (banco)</span>
-                </li>
-              </ol>
+            <aside class="destaque-lateral">
+              <div class="destaque-galeria" aria-label="Telas do app Squad Builder">
+                <img src="assets/squad-home.webp" width="400" height="870" loading="lazy"
+                     alt="Tela inicial do Squad Builder com a lista de jogadores e filtros por posição" />
+                <img src="assets/squad-time.webp" width="400" height="870" loading="lazy"
+                     alt="Tela do time montado, com o resumo de jogadores e valor total" />
+                <img src="assets/squad-jogador.webp" width="400" height="870" loading="lazy"
+                     alt="Tela de detalhes de um jogador, com posição, valor e rating" />
+              </div>
+
+              <div class="destaque-arquitetura" aria-label="Arquitetura do Squad Builder">
+                <h4>Arquitetura</h4>
+                <ol class="arquitetura-fluxo">
+                  <li>
+                    <span class="arq-camada">App mobile e web</span>
+                    <span class="arq-detalhe">React Native · Expo · React · Vite</span>
+                  </li>
+                  <li>
+                    <span class="arq-camada">API REST</span>
+                    <span class="arq-detalhe">NestJS · JWT · class-validator · Swagger</span>
+                  </li>
+                  <li>
+                    <span class="arq-camada">Banco de dados</span>
+                    <span class="arq-detalhe">PostgreSQL · Prisma · migrations</span>
+                  </li>
+                  <li>
+                    <span class="arq-camada">Produção</span>
+                    <span class="arq-detalhe">Render (API) · Neon (banco) · Vercel (web)</span>
+                  </li>
+                </ol>
+              </div>
             </aside>
           </div>
         </article>
